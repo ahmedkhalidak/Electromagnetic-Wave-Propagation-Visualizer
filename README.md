@@ -1,11 +1,4 @@
-تمام 👌
-دي **README كاملة وجاهزة لجيت هاب** بصياغة احترافية،
-وفيها **المعادلات مكتوبة بـ LaTeX** (هتظهر صح على GitHub)،
-وكمان **requirements + pip install**.
 
-تقدر تنسخها **كما هي** وتحطها في ملف `README.md`.
-
----
 
 # 📡 Electromagnetic Wave Propagation Visualizer
 
